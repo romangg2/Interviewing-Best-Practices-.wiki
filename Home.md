@@ -1,4 +1,4 @@
-<b>GH Best Practices</b>
+### GH Best Practices
 
 <b><u>All Interviewers:</u></b>
 
@@ -100,10 +100,9 @@ Clicking on the Greenhouse Kit & Scorecard:
 
       b. Clicking on the Activity Feed tab 
 
-![](https://d2mxuefqeaa7sj.cloudfront.net/s_7DFCAD21D081CCAD7CDC73BF4C47CAE743BBC1B9ED847F22EFF51AF1E4D122C3_1536342653244_Screen+Shot+2018-09-07+at+10.50.34+AM.png)
+![](https://d2mxuefqeaa7sj.cloudfront.net/s_7DFCAD21D081CCAD7CDC73BF4C47CAE743BBC1B9ED847F22EFF51AF1E4D122C3_1536342653244_Screen+Shot+2018-09-07+at+10.50.34+AM.png)   
 
-      
-      c. Select Scorecards from the dropdown in Filter. 
+ c. Select Scorecards from the dropdown in Filter. 
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_7DFCAD21D081CCAD7CDC73BF4C47CAE743BBC1B9ED847F22EFF51AF1E4D122C3_1536342763956_Screen+Shot+2018-09-07+at+10.52.12+AM.png)
 
       d. Scroll through all previous submitted scorecards. 
@@ -112,3 +111,6 @@ Clicking on the Greenhouse Kit & Scorecard:
     
 
 [How to schedule a customized post in GH](https://paper.dropbox.com/doc/Greenhouse-How-To-Sharing-Jobs-on-Social-Media--AMptAcI3gSbZMcOfqe8LMxlhAg-7ReyrJlHKYlFGRpBaKl6X)
+        
+
+     
