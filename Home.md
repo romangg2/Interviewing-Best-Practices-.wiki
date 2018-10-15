@@ -3,7 +3,7 @@
 <b><u>All Interviewers:</u></b>
 
 - Go through Resume/LinkedIn profile 24hrs before the interview
-- Go through the interview Prep Questions (Focus Areas) for your section 24hrs in advance. (Try to see if you want to focus a bit deeper on certain areas based on resume/LinkedIn review.) 
+- Go through the interview Prep Questions (Focus Areas) for your section 24hrs in advance. (This can be done earlier than 24hrs.) 
 - Read through previous notes from phone screens. This can be found in the Activity Feed - filter to Scorecards. 
 - Accept or Decline Interview Invites within 24hrs. (If no declines come within 24hrs, we will assume you can make the interview.)
 - If you Decline an Interview Invite - please provide context in order to help with rescheduling or possibly moving slots around. 
