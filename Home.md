@@ -32,7 +32,7 @@
 - Work with the recruiter to find dates that work with the team based on the candidate’s availability.
 - Remember to move around team meetings that might affect scheduling the onsite when ever possible. (Coordinators will work around meetings as much as possible.)
 - Check up on candidate if breaks are in the schedule (DC Onsite)
-  - If HM can’t do this, please have someone
+  - If HM can’t do this, please have someone else
 - Plan for new team members to be shadow interviewers once they been here  couple of months
   - Make sure to mentioned their name and section you want them to shadow
 
